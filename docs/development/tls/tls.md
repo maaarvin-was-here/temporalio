@@ -29,3 +29,8 @@ rm -v client.csr server.csr
 chmod -v 0400 ca-key.pem server-key.pem client-key.pem 
 chmod -v 0444 ca.pem server-cert.pem client-cert.pem
 ```
+
+## Automated Client mTLS Rotation
+
+If you are looking to automate client mTLS rotation (e.g. via Kubernetes cert-manager or SPIFFE/SPIRE), please refer to the [Automated Client mTLS Rotation Guide](automated-rotation.md).
+
